@@ -78,7 +78,7 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding:30px 0 40px;colo
 
 <section id="projects">
   <h2>Projects</h2>
-  <p class="sub">One system in three layers: it catches real attacks, triages them like a security operations centre, and is governed like a production service. Everything is live and the code is public.</p>
+  <p class="sub">The first three are one system in three layers: it catches real attacks, triages them like a security operations centre, and is governed like a production service. They are live and the code is public.</p>
 
   <article class="card proj">
     <img src="img/soc.jpg" alt="Live SOC console: open incidents with severity, source network and MITRE ATT&amp;CK techniques" width="1200" height="750">
@@ -109,6 +109,13 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding:30px 0 40px;colo
       <p><a href="https://shakthihs07-shs.github.io/ids-demo/live/">Run it in your browser</a> · <a href="https://shakthihs07-shs.github.io/ids-demo/">Results</a></p>
     </div>
   </article>
+
+  <article class="card">
+    <h3>Joiner-mover-leaver automation for Microsoft Entra ID</h3>
+    <p class="sub">An HR file drives account creation, role-based group changes and offboarding, with a dry run by default, an audit log and an access review mapped to ISO 27001 A.5.15 to A.5.18. Tested against mocked Microsoft Graph calls, not yet run on a live tenant.</p>
+    <ul class="tags"><li>PowerShell</li><li>Microsoft Graph</li><li>RBAC</li><li>Access review</li></ul>
+    <p><a href="https://github.com/shakthihs07-shs/entra-jml-automation">Code</a> · <a href="https://github.com/shakthihs07-shs/entra-jml-automation/blob/main/docs/sample-access-review.md">Sample access review</a></p>
+  </article>
 </section>
 
 <section id="roles">
@@ -131,6 +138,7 @@ footer{margin-top:56px;border-top:1px solid var(--line);padding:30px 0 40px;colo
       <li>An AI agent limited so that even a hijacked model cannot write or delete anything</li>
     </ul></div>
     <div class="card"><h3>IAM and IT operations</h3><ul>
+      <li><a href="https://github.com/shakthihs07-shs/entra-jml-automation">Joiner-mover-leaver automation for Entra ID</a></li>
       <li>Okta and Microsoft Entra ID: SSO, MFA, SCIM, RBAC, Conditional Access</li>
       <li>Intune and Jamf Pro for device management</li>
       <li>Bash, PowerShell and GPO automation</li>
