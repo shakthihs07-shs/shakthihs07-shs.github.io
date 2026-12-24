@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shakthihs07-shs.github.io/sitemap.xml
