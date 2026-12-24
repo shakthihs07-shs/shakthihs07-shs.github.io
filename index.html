@@ -144,7 +144,7 @@ footer{background:var(--navy);color:#c3cfef;font-size:14px;padding:0 max(5vw,20p
 
 <section class="band" style="padding-top:0"><div class="in">
   <h2>Ten ISO 27001 controls, checked every day</h2>
-  <p class="sub">A compliance platform that tests the honeypot server and six of my public repositories, including its own, and publishes whatever it finds.</p>
+  <p class="sub">A compliance platform that tests the honeypot server and my public code repositories, including its own, and publishes whatever it finds.</p>
   <article class="lede" style="margin-bottom:0">
     <a class="shot" href="https://shakthihs07-shs.github.io/live-compliance/"><img src="img/compliance.jpg" alt="Live compliance dashboard: 10 of 10 controls pass everywhere they apply, with no open findings, on 24 December 2026" width="1200" height="750" loading="lazy"></a>
     <div>
@@ -154,6 +154,22 @@ footer{background:var(--navy);color:#c3cfef;font-size:14px;padding:0 max(5vw,20p
       <ul class="tags"><li>ISO 27001</li><li>Continuous monitoring</li><li>Python</li><li>GitHub Actions</li></ul>
       <p class="links"><a href="https://shakthihs07-shs.github.io/live-compliance/">Open the dashboard</a><a href="https://github.com/shakthihs07-shs/live-compliance">Code</a></p>
       <p style="font-size:15px"><b style="color:var(--ink)">Limits:</b> it sees only what an outsider can see. It is not a certification, and passing a check does not mean the whole ISO control is met.</p>
+    </div>
+  </article>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in">
+  <h2>Assume the AI agent is already hijacked</h2>
+  <p class="sub">A security gateway between an AI agent and its tools. It does not guess whether hidden text has taken over the agent. It limits what the agent can still do.</p>
+  <article class="lede" style="margin-bottom:0">
+    <div class="out" style="margin:0"><span class="cap">605 attacks from a public benchmark, replayed by a fully hijacked agent</span><ul><li><span>Without the gateway</span><span class=hi>605 succeed</span></li><li><span>Nothing approved in advance</span><span>0 succeed</span></li><li><span>With an address book</span><span class=hi>21 succeed</span></li><li><span>Normal tasks that need no approval</span><span>37 to 48 of 97</span></li></ul></div>
+    <div>
+      <h3>Agent tool gateway</h3>
+      <p>Once the agent has read untrusted content, any action the policy does not cover waits for a person, who approves that exact action once. Tools whose description has changed are hidden.</p>
+      <p>All 21 attacks that got through were the same one: a phishing link sent to a colleague in the address book. An approved recipient is not an approved message.</p>
+      <ul class="tags"><li>Python</li><li>MCP</li><li>Prompt injection</li><li>AgentDojo</li></ul>
+      <p class="links"><a href="https://github.com/shakthihs07-shs/agent-tool-gateway">Code and full results</a></p>
+      <p style="font-size:15px"><b style="color:var(--ink)">Limits:</b> scripted attacks, not yet tried with a real AI model. The result assumes a person refuses the attack when asked, and similar gateways exist.</p>
     </div>
   </article>
 </div></section>
@@ -216,6 +232,7 @@ footer{background:var(--navy);color:#c3cfef;font-size:14px;padding:0 max(5vw,20p
       <li><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/tests">The test suite</a></li>
       <li><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot">Hardened containers and firewall setup</a></li>
       <li><a href="https://github.com/shakthihs07-shs/mcp-permission-auditor">AI agent and MCP permission auditor</a></li>
+      <li><a href="https://github.com/shakthihs07-shs/agent-tool-gateway">Security gateway for AI agents, measured on 605 attacks</a></li>
       <li><a href="https://github.com/shakthihs07-shs/read-only-agent">An AI agent limited so that even a hijacked model cannot write or delete anything</a></li>
     </ul></div>
     <div><h3>IAM and IT operations</h3><ul>
