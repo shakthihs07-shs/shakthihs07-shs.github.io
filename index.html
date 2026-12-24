@@ -178,11 +178,11 @@ footer{background:var(--navy);color:#c3cfef;font-size:14px;padding:0 max(5vw,20p
   <h2>Defend a small company, end to end</h2>
   <p class="sub">A fictional 25-person company &mdash; file server, staff portal, logins and Wazuh monitoring &mdash; attacked in one scripted run, then hardened. The same attack is measured before and after, so each control earns its place.</p>
   <article class="lede" style="margin-bottom:0">
-    <div class="out" style="margin:0"><span class="cap">With weak settings every step worked. After MFA, lockout, least privilege and an automatic response:</span><ul><li><span>Account takeover with a stolen password</span><span>blocked</span></li><li><span>Targeted password guessing</span><span>locked out</span></li><li><span>Ransomware-style run on 40 files</span><span class=hi>27 saved</span></li><li><span>Every attack step</span><span>still detected</span></li></ul></div>
+    <div class="out" style="margin:0"><span class="cap">The same attack, before and after hardening</span><ul><li><span>Portal login, stolen password</span><span>got in, now stopped</span></li><li><span>Targeted password guessing</span><span>got in, now locked out</span></li><li><span>SSH with the same password</span><span>refused both times</span></li><li><span>Ransomware-style rename, 15 files</span><span class=hi>15 renamed both times</span></li></ul></div>
     <div>
       <h3>Company defence lab</h3>
-      <p>One controlled intrusion &mdash; password spray, a stolen-password portal login, credential reuse and a ransomware-style file rename &mdash; run through real monitoring. Multi-factor login and account lockout close the stolen-password paths; least privilege keeps the damage to one folder and a backup restores it; and when the ransomware alert fires, an automatic response disables the account mid-attack.</p>
-      <p>Every claim is a script that fails if the result changes, and the working controls are mapped to ISO 27001:2022.</p>
+      <p>One controlled intrusion &mdash; password spray, a stolen-password portal login, credential reuse and a ransomware-style file rename &mdash; run through real monitoring. Multi-factor login and account lockout stop the portal login and the guessing. They do not cover the file share, so the files there were still renamed: folder permissions keep that to one folder, and a backup restored all 15.</p>
+      <p>In a separate, deliberately slow run on 40 files, an automatic response disabled the account after 13 were renamed and 27 stayed intact. The controls are mapped to ISO 27001:2022.</p>
       <ul class="tags"><li>Wazuh</li><li>Keycloak</li><li>Docker</li><li>ISO 27001</li></ul>
       <p class="links"><a href="https://github.com/shakthihs07-shs/company-defence-lab">Code and full write-up</a></p>
       <p style="font-size:15px"><b style="color:var(--ink)">Limits:</b> fictional data in an isolated lab. The automatic response reduces damage rather than preventing it, and locks out the real user until re-enabled.</p>
@@ -244,7 +244,7 @@ footer{background:var(--navy);color:#c3cfef;font-size:14px;padding:0 max(5vw,20p
       <li><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot/soc/rules">Sigma detection rules</a></li>
       <li><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/10_live_soc_and_ai_analyst.md">Incident pipeline and AI triage</a></li>
       <li><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/09_shadow_mode.md">The ML detector on real traffic</a></li>
-      <li><a href="https://github.com/shakthihs07-shs/company-defence-lab">Wazuh rules and an attack that trips every one</a></li>
+      <li><a href="https://github.com/shakthihs07-shs/company-defence-lab">Wazuh detection rules and the attack that tests them</a></li>
     </ul></div>
     <div><h3>Security engineering</h3><ul>
       <li><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/tests">The test suite</a></li>
