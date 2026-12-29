@@ -183,10 +183,10 @@ footer{background:var(--navy);color:#c3cfef;font-size:14px;padding:0 max(5vw,20p
       <h3>AI security projects</h3>
       <p><b style="color:var(--ink)">Chatbot:</b> better instructions alone still let 18 attacks through. What worked was not giving the model the secret, or any text written by strangers.</p>
       <p><b style="color:var(--ink)">Command agent:</b> one line hidden in a meeting note made it open a salary file, 3 of 3 times. With the guard it still tried, was blocked, and every try is in the log.</p>
-      <p><b style="color:var(--ink)">Model scanner:</b> finds code hidden in AI model files without opening them. I scanned five public Hugging Face models and found nothing dangerous.</p>
+      <p><b style="color:var(--ink)">Model scanner:</b> finds code hidden in AI model files without opening them. I scanned the 1,000 most downloaded models on Hugging Face and found no malicious code, but 78 contain files that can run code and offer no safetensors version.</p>
       <ul class="tags"><li>Python</li><li>Prompt injection</li><li>Least privilege</li><li>Model supply chain</li></ul>
-      <p class="links"><a href="https://github.com/shakthihs07-shs/ai-security-projects">Code and all results</a><a href="https://github.com/shakthihs07-shs/ai-security-projects/tree/main/3-command-agent">The blocked attempts</a></p>
-      <p style="font-size:15px"><b style="color:var(--ink)">Limits:</b> one small model, attacks I wrote myself, three runs each, fictional data. The numbers compare before and after; they are not rates for other AI systems.</p>
+      <p class="links"><a href="https://github.com/shakthihs07-shs/ai-security-projects">Code and all results</a><a href="https://github.com/shakthihs07-shs/ai-security-projects/tree/main/3-command-agent">The blocked attempts</a><a href="https://github.com/shakthihs07-shs/ai-security-projects/blob/main/2-model-scanner/SURVEY.md">The 1,000-model scan</a></p>
+      <p style="font-size:15px"><b style="color:var(--ink)">Limits:</b> the attack numbers come from one small model, attacks I wrote myself, three runs each and fictional data; they compare before and after. The scan opened only files that can carry code, and 21 of the 1,000 models were locked.</p>
     </div>
   </article>
 </div></section>
