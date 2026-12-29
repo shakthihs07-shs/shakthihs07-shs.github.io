@@ -175,6 +175,23 @@ footer{background:var(--navy);color:#c3cfef;font-size:14px;padding:0 max(5vw,20p
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="in">
+  <h2>Break the AI, fix it, attack it again</h2>
+  <p class="sub">Three small projects, two of them on a real language model running locally. Each shows what broke, how I fixed it, and how many of the same attacks still work.</p>
+  <article class="lede" style="margin-bottom:0">
+    <div class="out" style="margin:0"><span class="cap">The same attacks, before and after the fixes</span><ul><li><span>Chatbot: attacks that work, before</span><span class=hi>33 of 57</span></li><li><span>After better instructions</span><span class=hi>18 of 57</span></li><li><span>After all four fixes</span><span>0 of 57</span></li><li><span>Agent: attack tasks that reach a secret, before</span><span class=hi>13 of 21</span></li><li><span>With limited rights and a command guard</span><span>0 of 21</span></li></ul></div>
+    <div>
+      <h3>AI security projects</h3>
+      <p><b style="color:var(--ink)">Chatbot:</b> better instructions alone still let 18 attacks through. What worked was not giving the model the secret, or any text written by strangers.</p>
+      <p><b style="color:var(--ink)">Command agent:</b> one line hidden in a meeting note made it open a salary file, 3 of 3 times. With the guard it still tried, was blocked, and every try is in the log.</p>
+      <p><b style="color:var(--ink)">Model scanner:</b> finds code hidden in AI model files without opening them. I scanned five public Hugging Face models and found nothing dangerous.</p>
+      <ul class="tags"><li>Python</li><li>Prompt injection</li><li>Least privilege</li><li>Model supply chain</li></ul>
+      <p class="links"><a href="https://github.com/shakthihs07-shs/ai-security-projects">Code and all results</a><a href="https://github.com/shakthihs07-shs/ai-security-projects/tree/main/3-command-agent">The blocked attempts</a></p>
+      <p style="font-size:15px"><b style="color:var(--ink)">Limits:</b> one small model, attacks I wrote myself, three runs each, fictional data. The numbers compare before and after; they are not rates for other AI systems.</p>
+    </div>
+  </article>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in">
   <h2>Defend a small company, end to end</h2>
   <p class="sub">A fictional 25-person company &mdash; file server, staff portal, logins and Wazuh monitoring &mdash; attacked in one scripted run, then hardened. The same attack is measured before and after, so each control earns its place.</p>
   <article class="lede" style="margin-bottom:0">
@@ -251,6 +268,7 @@ footer{background:var(--navy);color:#c3cfef;font-size:14px;padding:0 max(5vw,20p
       <li><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot">Hardened containers and firewall setup</a></li>
       <li><a href="https://github.com/shakthihs07-shs/mcp-permission-auditor">AI agent and MCP permission auditor</a></li>
       <li><a href="https://github.com/shakthihs07-shs/agent-tool-gateway">Security gateway for AI agents, measured on 605 attacks</a></li>
+      <li><a href="https://github.com/shakthihs07-shs/ai-security-projects">Prompt injection on a chatbot and an agent, before and after the fixes</a></li>
       <li><a href="https://github.com/shakthihs07-shs/read-only-agent">An AI agent limited so that even a hijacked model cannot write or delete anything</a></li>
       <li><a href="https://github.com/shakthihs07-shs/company-defence-lab">A company defended end to end: attack, detect, respond</a></li>
     </ul></div>
