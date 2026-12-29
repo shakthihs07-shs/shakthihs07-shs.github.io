@@ -3,7 +3,7 @@
 const still = matchMedia('(prefers-reduced-motion: reduce)');
 const sky = document.getElementById('sky'), s = sky.getContext('2d');
 const globe = document.getElementById('globe'), g = globe.getContext('2d');
-const SUN = '255,207,31', rad = Math.PI / 180;
+const SUN = getComputedStyle(document.documentElement).getPropertyValue('--shot').trim() || '255,207,31', rad = Math.PI / 180;
 
 // Stars: fixed behind the whole page. They drift, move a little with scrolling, and link up near the pointer.
 let W, H, stars = [], mouse = null;

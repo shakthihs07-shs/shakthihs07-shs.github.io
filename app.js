@@ -12,7 +12,7 @@ const idle = () => `Automated scans and login attempts from ${num(data.distinct_
 function draw() {
   bars = view === 'hour'
     ? data.by_hour.map((r, i) => { const d = hour(r.key); return {n: r.count, label: i % 4 ? '' : hh(d), say: `From ${hh(d)} to ${hh(new Date(+d + 36e5))} your time: ${num(r.count)} attack events`} })
-    : data['by_' + view].slice(0, innerWidth < 620 ? 6 : 10).map(r => { const name = view === 'country' ? place(r.key) : r.key; return {n: r.count, label: view === 'technique' && innerWidth < 620 ? name.split(' ')[0] : name, say: `${name}: ${num(r.count)} attack events`} });
+    : data['by_' + view].slice(0, chart.clientWidth < 620 ? 6 : 10).map(r => { const name = view === 'country' ? place(r.key) : r.key; return {n: r.count, label: view === 'technique' && chart.clientWidth < 620 ? name.split(' ')[0] : name, say: `${name}: ${num(r.count)} attack events`} });
   const top = Math.max(1, ...bars.map(b => b.n));
   chart.replaceChildren(...bars.map(b => {
     const col = document.createElement('div'), bar = document.createElement('i'), label = document.createElement('span');
