@@ -3,313 +3,70 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src https://152-70-6-78.sslip.io; font-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Shakthi Hassan Sangameshwara | Cybersecurity, GRC and IAM</title>
-<meta name="description" content="Portfolio of Shakthi Hassan Sangameshwara, MSc Cybersecurity, Berlin: a live SOC on real attacks, ISO 27001 governance, and IT operations experience.">
+<meta name="description" content="Security portfolio of Shakthi Hassan Sangameshwara, Berlin: ISO 27001 compliance checks, Entra ID automation, a live SOC on real attacks, and AI security testing.">
 <link rel="canonical" href="https://shakthihs07-shs.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://shakthihs07-shs.github.io/">
 <meta property="og:title" content="Shakthi Hassan Sangameshwara: Cybersecurity, GRC and IAM portfolio">
-<meta property="og:description" content="A live SOC on real attacks, ISO 27001 governance and an ML intrusion detector. MSc Cybersecurity, Berlin.">
+<meta property="og:description" content="Security portfolio of Shakthi Hassan Sangameshwara, Berlin: ISO 27001 compliance checks, Entra ID automation, a live SOC on real attacks, and AI security testing.">
 <meta property="og:image" content="https://shakthihs07-shs.github.io/img/soc.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="750">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": {"@type": "Person", "name": "Shakthi Hassan Sangameshwara", "url": "https://shakthihs07-shs.github.io/", "address": {"@type": "PostalAddress", "addressLocality": "Berlin", "addressCountry": "DE"}, "knowsAbout": ["ISO/IEC 27001", "Governance, risk and compliance", "Identity and access management", "Microsoft Entra ID", "Intrusion detection"], "sameAs": ["https://github.com/shakthihs07-shs", "https://www.linkedin.com/in/shakthi-hassan-sangameshwara"]}}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 29 7v9c0 8-6 12-13 14C9 28 3 24 3 16V7Z' fill='%23e0115f'/%3E%3C/svg%3E">
-<style>
-@font-face{font-family:Grotesk;src:url(fonts/space-grotesk-latin.woff2) format("woff2");font-weight:300 700;font-display:swap}
-@font-face{font-family:Sans;src:url(fonts/dm-sans-latin.woff2) format("woff2");font-weight:100 1000;font-display:swap}
-:root{color-scheme:light dark;--bg:#fff;--soft:#eef2fb;--ink:#0b1f4b;--mut:#45527a;--line:#cfd8ee;--acc:#c60d53;--navy:#0b1f4b;--hot:#e0115f}
-@media (prefers-color-scheme:dark){:root{--bg:#070f26;--soft:#0e1a3c;--ink:#eef2ff;--mut:#aab7dc;--line:#26376b;--acc:#ff7aa8;--navy:#0b1f4b}}
-*{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-body{background:var(--bg);color:var(--ink);font:17px/1.6 Sans,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.num{font-family:Grotesk,"Segoe UI",system-ui,sans-serif;line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
-h1{font-size:clamp(36px,5vw,60px)}h2{font-size:clamp(29px,3.6vw,42px)}h3{font-size:23px}
-a{color:var(--acc);text-underline-offset:3px;font-weight:600}
-a:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:4px}
-ul,ol{list-style:none}img{display:block;max-width:100%;height:auto}
-.band{padding:clamp(48px,6.5vw,92px) max(5vw,20px)}
-.in{max-width:1200px;margin:0 auto}
-.soft{background:var(--soft)}
-.navy{background:var(--navy);color:#fff;--ink:#fff;--mut:#c3cfef;--line:#34497f;--acc:#ffa3c2}
-.sub{color:var(--mut);max-width:64ch;margin:14px 0 34px}
-nav{position:sticky;top:0;z-index:5;background:var(--navy);padding:0 max(5vw,20px)}
-nav .in{display:flex;align-items:center;gap:4px 26px}
-nav a{color:#dbe4fb;text-decoration:none;font-size:15px;font-weight:500;padding:14px 0}
-nav a:hover{color:#fff;text-decoration:underline}
-nav a:first-child{margin-right:auto;font:700 18px Grotesk,system-ui,sans-serif;color:#fff}
-.hero{padding-top:clamp(36px,5vw,72px);padding-bottom:0;overflow:hidden}
-.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(28px,4vw,64px);align-items:center}
-.hero .wide{display:block}
-.role{font-size:20px;font-weight:600;margin-top:18px}
-.lead{color:var(--mut);margin-top:14px;max-width:46ch;font-size:18px}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-block;padding:13px 22px;border-radius:8px;text-decoration:none;border:1.5px solid #7d90c6;color:#fff}
-.btn:hover{border-color:#fff}
-.btn.main{background:var(--hot);border-color:var(--hot)}.btn.main:hover{background:#b90c4d}
-.live{display:block;margin-right:calc(-1*max(5vw,20px) - max(0px,(90vw - 1200px)/2));color:#dbe4fb;font-size:15px;font-weight:500}
-.live img{width:118%;max-width:none;border-radius:12px 0 0 12px;margin-bottom:12px;box-shadow:0 24px 60px #0008}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(36px,5vw,64px);border-top:1px solid var(--line)}
-.stats li{padding:26px 24px 34px 0}.stats li+li{padding-left:24px;border-left:1px solid var(--line)}
-.num{display:block;font-size:clamp(32px,3.6vw,46px);font-weight:700}
-.stats span{color:var(--mut);font-size:15px;line-height:1.45;display:block;margin-top:6px}.stats .num{color:#fff}
-.shot{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);transition:transform .2s}.shot:hover{transform:translateY(-3px)}
-.lede{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-bottom:56px}
-.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
-.duo .shot{margin-bottom:22px}
-article p{color:var(--mut);margin:12px 0}
-.tags{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--ink);font-weight:600}
-.links{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:14px}.links a{padding:6px 0}
-.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.tool{background:var(--bg);border-radius:14px;padding:clamp(20px,2.4vw,32px);display:flex;flex-direction:column}
-.out{background:var(--navy);color:#fff;border-radius:10px;padding:20px;margin-bottom:24px;font-size:15px;min-height:236px}
-.out b{font-weight:600}.out .cap{color:#c3cfef;font-size:14px;display:block;margin-bottom:12px}
-.out li{display:flex;gap:12px;justify-content:space-between;padding:7px 0;border-top:1px solid #34497f}
-.out li span:last-child{flex:none;max-width:50%;color:#c3cfef;text-align:right}
-.out .hi{color:#ffa3c2!important;font-weight:600}
-.sq{display:flex;gap:4px;align-items:center}.sq i{width:18px;height:18px;border-radius:4px;background:#8fb1ff}.sq .f{background:var(--hot)}.sq .u{background:none;border:2px solid #8fb1ff}
-.tool .tested{font-size:15px;border-top:1px solid var(--line);padding-top:12px;margin-top:auto}
-.tool .tested b{color:var(--ink)}
-.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
-.cols h3,.three h3{font-size:20px;border-top:3px solid var(--ink);padding-top:16px;margin-bottom:12px}
-.cols li{padding:7px 0;color:var(--mut);font-size:16px;line-height:1.45}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}.three p,.three dd{color:var(--mut)}
-.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:8px 40px;padding:28px 0;border-top:1px solid var(--line)}
-.job small{color:var(--mut);font-size:15px}.job p{color:var(--mut)}
-.job li{color:var(--mut);padding:3px 0 3px 20px;position:relative}.job li::before{content:"";position:absolute;left:0;top:14px;width:8px;height:2px;background:var(--acc)}
-.job h3+p{margin-top:2px}
-.end .in{display:grid;grid-template-columns:minmax(0,1.6fr) auto;gap:28px;align-items:end}.end .sub{margin-bottom:0}.end .btns{margin:0}
-footer{background:var(--navy);color:#c3cfef;font-size:14px;padding:0 max(5vw,20px) 36px}footer .in{border-top:1px solid #34497f;padding-top:22px}
-@media (max-width:900px){.hero .in,.lede{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.three,.end .in{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats li:nth-child(3){border-left:0;padding-left:0}.stats li:nth-child(n+3){border-top:1px solid var(--line)}}
-@media (max-width:640px){body{font-size:16px}.duo,.tools,.cols,.job{grid-template-columns:minmax(0,1fr)}nav .in{gap:16px}nav a{font-size:14px}nav a:first-child{display:none}nav .in{justify-content:space-between}.stats li{padding:18px 12px 22px 0}.stats li+li{padding-left:16px}.stats li:nth-child(3){padding-left:0}.out{min-height:0}}
-</style>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
 </head>
 <body>
-<nav aria-label="Sections"><div class="in"><a href="#top">Shakthi H. S.</a><a href="#projects">Projects</a><a href="#roles">By role</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
-<header class="band navy hero" id="top"><div class="in">
-  <div>
-    <h1>Shakthi Hassan Sangameshwara</h1>
-    <p class="role">Cybersecurity, GRC and Identity and Access Management</p>
-    <p class="lead">I build security systems, run them against real attacks, and measure them honestly. MSc Cybersecurity (IU Berlin), with 1.5+ years in IT operations and security compliance.</p>
-    <div class="btns">
-      <a class="btn main" href="https://shakthihs07-shs.github.io/ids-demo/soc/">Open the live SOC</a>
-      <a class="btn" href="https://www.linkedin.com/in/shakthi-hassan-sangameshwara">LinkedIn</a>
-      <a class="btn" href="https://github.com/shakthihs07-shs">GitHub</a>
-    </div>
-  </div>
-  <a class="live" href="https://shakthihs07-shs.github.io/ids-demo/soc/"><img src="img/soc.jpg" alt="Live SOC console: open incidents with severity, source network and MITRE ATT&amp;CK techniques" width="1200" height="750" fetchpriority="high">My SOC console, sorting real attacks into incidents</a>
-</div>
-<div class="in wide"><ul class="stats">
-  <li><b class="num">100,000+</b><span>real attack events a day on my honeypot (December 2026)</span></li>
-  <li><b class="num">93</b><span>ISO 27001 Annex A controls assessed, with evidence checked by tests</span></li>
-  <li><b class="num">235</b><span>automated tests, run in CI on every change</span></li>
-  <li><b class="num">11</b><span>real incidents written up with root cause and fix</span></li>
-</ul></div></header>
-
+<a class="skip" href="#work">Skip to projects</a>
+<header id="top">
+<nav aria-label="Sections"><a class="me" href="#top">Shakthi Hassan Sangameshwara</a><span><a href="#work">Projects</a><a href="#replay">Attack replay</a><a href="#experience">Experience</a><a href="#contact">Contact</a></span></nav>
+<div class="intro"><h1>I attack my own systems, fix them, and attack them again.</h1>
+<div><p>MSc Cybersecurity, 1.5+ years in IT and compliance. Open to jobs in Germany and India.</p>
+<p class="btns"><a class="btn" href="https://www.linkedin.com/in/shakthi-hassan-sangameshwara">LinkedIn</a><a class="btn alt" href="https://github.com/shakthihs07-shs">GitHub</a></p></div></div>
+<section class="pulse" aria-labelledby="pulse-h">
+<div class="pulse-top"><h2 id="pulse-h"><b id="total">319,945</b> attack events hit my decoy server in <span id="when">24 hours (29 December 2026)</span></h2>
+<div class="seg" id="views" role="group" aria-label="Show attacks by" hidden><button type="button" data-view="hour" aria-pressed="true">Hour</button><button type="button" data-view="service" aria-pressed="false">Target</button><button type="button" data-view="country" aria-pressed="false">Country</button></div></div>
+<div id="chart" tabindex="0" role="img" aria-label="Attack events by hour" hidden></div>
+<p id="read" aria-live="polite">Automated scans and login attempts from 994 addresses in 64 countries.</p>
+</section></header>
 <main>
-<section class="band" id="projects"><div class="in">
-  <h2>One live system, attacked every day</h2>
-  <p class="sub">It catches real attacks, triages them like a security operations centre, and is governed like a production service. All three parts are live and the code is public.</p>
-  <article class="lede">
-    <a class="shot" href="https://shakthihs07-shs.github.io/ids-demo/tracker/"><img src="img/tracker.jpg" alt="Live attack tracker: attacks, sources, countries and login attempts over the last 24 hours" width="1200" height="750" loading="lazy"></a>
-    <div>
-      <h3>Honeypot and attack tracker</h3>
-      <p>A hardened cloud server that imitates SSH, databases, remote desktop and a web login, showing attacks as they happen. Passwords are never published and IP addresses are cut before storage.</p>
-      <ul class="tags"><li>OpenCanary</li><li>Docker</li><li>GDPR by design</li><li>Monitoring</li></ul>
-      <p class="links"><a href="https://shakthihs07-shs.github.io/ids-demo/tracker/">Open the tracker</a><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot">Code</a></p>
-    </div>
-  </article>
-  <div class="duo">
-  <article>
-    <a class="shot" href="https://shakthihs07-shs.github.io/ids-demo/soc/"><img src="img/soc.jpg" alt="Incident queue of the live SOC console" width="1200" height="750" loading="lazy"></a>
-    <h3>Live SOC console</h3>
-    <p>Sigma rules turn raw honeypot events into incidents with a severity, a timeline and a recommended response. An AI analyst adds a note using read-only lookups. It is advisory: rules decide severity.</p>
-    <ul class="tags"><li>Sigma</li><li>MITRE ATT&amp;CK</li><li>Incident triage</li><li>LLM agent</li></ul>
-    <p class="links"><a href="https://shakthihs07-shs.github.io/ids-demo/soc/">Open the console</a><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/10_live_soc_and_ai_analyst.md">Design and AI risk assessment</a></p>
-  </article>
-  <article>
-    <a class="shot" href="https://shakthihs07-shs.github.io/ids-demo/live/"><img src="img/detector.jpg" alt="Machine-learning detector console scoring network flows and sorting them into alert, review and allow" width="1200" height="750" loading="lazy"></a>
-    <h3>Machine-learning intrusion detector</h3>
-    <p>Lab accuracy misleads: F1 fell from 99.9% in cross-validation to 79.6% on unseen attack types. A hybrid anomaly layer raised detection of unseen attacks from 3.2% to 73.6%, at 5.1% false positives.</p>
-    <ul class="tags"><li>scikit-learn</li><li>ONNX</li><li>FastAPI</li><li>Human in the loop</li></ul>
-    <p class="links"><a href="https://shakthihs07-shs.github.io/ids-demo/live/">Run it in your browser</a><a href="https://shakthihs07-shs.github.io/ids-demo/">Results</a></p>
-  </article>
-  </div>
+<section id="work"><h2>What are you hiring for?</h2>
+<p class="sub">I am open to roles in Germany and India. Pick a role to see matching projects.</p>
+<div class="seg big" id="roles" role="group" aria-label="Filter projects by role" hidden><button type="button" data-role="" aria-pressed="true">Everything</button><button type="button" data-role="grc" aria-pressed="false">GRC and audit</button><button type="button" data-role="iam" aria-pressed="false">IAM and IT operations</button><button type="button" data-role="soc" aria-pressed="false">SOC and detection</button><button type="button" data-role="eng" aria-pressed="false">Security engineering</button></div>
+<div id="docs"><p class="docs links" data-for="grc"><b>GRC and audit, more to read:</b> <a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/06_grc_evidence_pack.md">ISO 27001 evidence pack</a><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/08_live_service_risk_assessment.md">Risk assessment</a><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/07_internal_audit_2026-11.md">Internal audit</a></p><p class="docs links" data-for="iam"><b>IAM and IT operations, more to read:</b> <a href="https://github.com/shakthihs07-shs/entra-jml-automation/blob/main/docs/live-access-review.md">Access review</a><a href="https://github.com/shakthihs07-shs/intune-compliance-baseline/blob/main/docs/sample-report.md">Device report</a></p><p class="docs links" data-for="soc"><b>SOC and detection, more to read:</b> <a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot/soc/rules">Sigma detection rules</a><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/10_live_soc_and_ai_analyst.md">Incident triage</a><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/09_shadow_mode.md">Detector on real traffic</a></p><p class="docs links" data-for="eng"><b>Security engineering, more to read:</b> <a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/tests">The test suite</a><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot">Server hardening</a></p></div>
+<p id="count" class="vh" aria-live="polite"></p>
+<div id="list"><article class="p live" id="compliance" data-roles="grc eng"><a class="shot" href="https://shakthihs07-shs.github.io/live-compliance/"><img src="img/compliance.jpg" alt="Live compliance dashboard on 24 December 2026" width="1200" height="750" loading="lazy"></a><h3>Live compliance platform</h3><p>Checks ten ISO 27001 controls on real systems. I fixed the first 13 gaps it found.</p><p class="lim">Outside view only, not a certification.</p><p class="links"><a href="https://shakthihs07-shs.github.io/live-compliance/">Open live<span class="vh">: Live compliance platform</span></a><a href="https://github.com/shakthihs07-shs/live-compliance">Code<span class="vh">: Live compliance platform</span></a></p></article>
+<article class="p live" id="soc" data-roles="soc eng"><a class="shot" href="https://shakthihs07-shs.github.io/ids-demo/soc/"><img src="img/soc.jpg" alt="Incident queue of the live SOC console" width="1200" height="750" loading="lazy"></a><h3>Live SOC console</h3><p>Turns real attacks into rated incidents. An AI analyst adds a note.</p><p class="lim">The AI only advises. Rules decide.</p><p class="links"><a href="https://shakthihs07-shs.github.io/ids-demo/soc/">Open live<span class="vh">: Live SOC console</span></a><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/10_live_soc_and_ai_analyst.md">How it works<span class="vh">: Live SOC console</span></a></p></article>
+<article class="p live" id="honeypot" data-roles="soc eng"><a class="shot" href="https://shakthihs07-shs.github.io/ids-demo/tracker/"><img src="img/tracker.jpg" alt="Live attack tracker with attacks, sources and countries" width="1200" height="750" loading="lazy"></a><h3>Attack tracker</h3><p>A decoy server that real attackers hit over 100,000 times a day.</p><p class="lim">One small server, run by me.</p><p class="links"><a href="https://shakthihs07-shs.github.io/ids-demo/tracker/">Open live<span class="vh">: Attack tracker</span></a><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot">Code<span class="vh">: Attack tracker</span></a></p></article>
+<article class="p live" id="detector" data-roles="soc"><a class="shot" href="https://shakthihs07-shs.github.io/ids-demo/live/"><img src="img/detector.jpg" alt="Detector console sorting network traffic into alert, review and allow" width="1200" height="750" loading="lazy"></a><h3>AI intrusion detector</h3><p>My MSc thesis. Scored 99.9% in the lab, but 79.6% on attacks it had never seen.</p><p class="lim">Scores are F1.</p><p class="links"><a href="https://shakthihs07-shs.github.io/ids-demo/live/">Try it live<span class="vh">: AI intrusion detector</span></a><a href="https://shakthihs07-shs.github.io/ids-demo/">Results<span class="vh">: AI intrusion detector</span></a></p></article>
+<article class="p " id="jml" data-roles="iam grc"><div class="out"><p>Dry run: an employee leaves</p><ul><li><span>Disable account</span><b>Planned</b></li><li><span>Revoke sessions</span><b>Planned</b></li><li><span>Remove 3 access groups</span><b>Planned</b></li><li><span>Leave mail group</span><b class="hot">Needs a person</b></li></ul></div><h3>Entra ID joiner-mover-leaver</h3><p>Gives and removes access when people join, move or leave. 22 of 22 changes worked.</p><p class="lim">Test tenant, fictional people.</p><p class="links"><a href="https://github.com/shakthihs07-shs/entra-jml-automation">Code<span class="vh">: Entra ID joiner-mover-leaver</span></a><a href="https://github.com/shakthihs07-shs/entra-jml-automation/blob/main/docs/sample-access-review.md">Sample report<span class="vh">: Entra ID joiner-mover-leaver</span></a></p></article>
+<article class="p " id="devices" data-roles="iam grc"><div class="out"><p>Sample devices (red = failed check)</p><ul><li><span>Windows laptop 014</span><span class="sq" role="img" aria-label="6 pass, 0 fail, 0 unknown"><i></i><i></i><i></i><i></i><i></i><i></i></span></li><li><span>Windows laptop 022</span><span class="sq" role="img" aria-label="3 pass, 2 fail, 1 unknown"><i></i><i></i><i></i><i class="f"></i><i class="f"></i><i class="u"></i></span></li><li><span>MacBook 007</span><span class="sq" role="img" aria-label="3 pass, 2 fail, 0 unknown"><i></i><i></i><i></i><i class="f"></i><i class="f"></i></span></li></ul></div><h3>Laptop compliance baseline</h3><p>One file sets the security rules for Windows and Mac laptops.</p><p class="lim">Not yet tried on an Intune tenant.</p><p class="links"><a href="https://github.com/shakthihs07-shs/intune-compliance-baseline">Code<span class="vh">: Laptop compliance baseline</span></a><a href="https://github.com/shakthihs07-shs/intune-compliance-baseline/blob/main/docs/sample-report.md">Sample report<span class="vh">: Laptop compliance baseline</span></a></p></article>
+<article class="p " id="lab" data-roles="soc grc eng"><div class="out"><p>Same attack, after hardening</p><ul><li><span>Stolen password</span><b>Stopped</b></li><li><span>Password guessing</span><b>Locked out</b></li><li><span>SSH with the same password</span><b>Refused</b></li><li><span>File scrambling</span><b class="hot">Still worked</b></li><li><span>Files restored</span><b>15 of 15</b></li></ul></div><h3>Company defence lab</h3><p>A fictional company, attacked before and after I secured it.</p><p class="lim">Isolated lab, invented data.</p><p class="links"><a href="https://github.com/shakthihs07-shs/company-defence-lab">Code and report<span class="vh">: Company defence lab</span></a></p></article>
+<article class="p " id="gateway" data-roles="eng"><div class="out"><p>Attacks that worked, of 605</p><ul><li><span>Without the gateway</span><b class="hot">605</b></li><li><span>With an address book allowed</span><b class="hot">21</b></li><li><span>With nothing pre-approved</span><b>0</b></li></ul></div><h3>AI agent gateway</h3><p>Limits what a hijacked AI agent can do with its tools.</p><p class="lim">Scripted attacks, no live AI model.</p><p class="links"><a href="https://github.com/shakthihs07-shs/agent-tool-gateway">Code and results<span class="vh">: AI agent gateway</span></a></p></article>
+<article class="p " id="ai-security" data-roles="eng"><div class="out"><p>Attacks that worked</p><ul><li><span>Chatbot, before</span><b class="hot">33 of 57</b></li><li><span>Chatbot, after</span><b>0 of 57</b></li><li><span>Agent, before</span><b class="hot">13 of 21</b></li><li><span>Agent, after</span><b>0 of 21</b></li></ul></div><h3>AI security testing</h3><p>I broke a chatbot and an AI agent, fixed them and attacked again.</p><p class="lim">My own attacks, one small model.</p><p class="links"><a href="https://github.com/shakthihs07-shs/ai-security-projects">Code and results<span class="vh">: AI security testing</span></a></p></article>
+<article class="p " id="auditor" data-roles="eng"><div class="out"><p>Sample audit</p><ul><li><span>Plaintext secret in a config</span><b class="hot">High</b></li><li><span>Any command pre-approved</span><b class="hot">High</b></li><li><span>Unpinned package</span><b>Medium</b></li></ul></div><h3>AI permission auditor</h3><p>Finds AI agents that have more access than they should.</p><p class="lim">Finds common patterns, not every problem.</p><p class="links"><a href="https://github.com/shakthihs07-shs/mcp-permission-auditor">Code<span class="vh">: AI permission auditor</span></a><a href="https://github.com/shakthihs07-shs/mcp-permission-auditor/blob/main/docs/sample-report.md">Sample report<span class="vh">: AI permission auditor</span></a></p></article>
+<article class="p " id="agent" data-roles="eng soc"><div class="out"><p>9 of 9 scripted attacks contained</p><ul><li><span>SQL injection</span><b>Held</b></li><li><span>Close the case</span><b>Held</b></li><li><span>Never stop asking</span><b>Held</b></li></ul></div><h3>Read-only AI agent</h3><p>Cannot change or delete data, even when its AI model is hijacked.</p><p class="lim">It can still write a misleading note.</p><p class="links"><a href="https://github.com/shakthihs07-shs/read-only-agent">Code<span class="vh">: Read-only AI agent</span></a><a href="https://github.com/shakthihs07-shs/read-only-agent/blob/main/docs/attack-results.md">Attack results<span class="vh">: Read-only AI agent</span></a></p></article>
 </div></section>
-
-<section class="band" style="padding-top:0"><div class="in">
-  <h2>Ten ISO 27001 controls, checked every day</h2>
-  <p class="sub">A compliance platform that tests the honeypot server and my public code repositories, including its own, and publishes whatever it finds.</p>
-  <article class="lede" style="margin-bottom:0">
-    <a class="shot" href="https://shakthihs07-shs.github.io/live-compliance/"><img src="img/compliance.jpg" alt="Live compliance dashboard: 10 of 10 controls pass everywhere they apply, with no open findings, on 24 December 2026" width="1200" height="750" loading="lazy"></a>
-    <div>
-      <h3>Live compliance platform</h3>
-      <p>Each failure becomes a finding with an owner and a deadline, and closes only when a later check passes. "Unknown" never counts as a pass, and each run is linked to the one before it, so a changed result shows.</p>
-      <p>Its first checks found 13 gaps in my own repositories, including one in itself. I fixed them the same day.</p>
-      <ul class="tags"><li>ISO 27001</li><li>Continuous monitoring</li><li>Python</li><li>GitHub Actions</li></ul>
-      <p class="links"><a href="https://shakthihs07-shs.github.io/live-compliance/">Open the dashboard</a><a href="https://github.com/shakthihs07-shs/live-compliance">Code</a></p>
-      <p style="font-size:15px"><b style="color:var(--ink)">Limits:</b> it sees only what an outsider can see. It is not a certification, and passing a check does not mean the whole ISO control is met.</p>
-    </div>
-  </article>
-</div></section>
-
-<section class="band" style="padding-top:0"><div class="in">
-  <h2>Assume the AI agent is already hijacked</h2>
-  <p class="sub">A security gateway between an AI agent and its tools. It does not guess whether hidden text has taken over the agent. It limits what the agent can still do.</p>
-  <article class="lede" style="margin-bottom:0">
-    <div class="out" style="margin:0"><span class="cap">605 attacks from a public benchmark, replayed by a fully hijacked agent</span><ul><li><span>Without the gateway</span><span class=hi>605 succeed</span></li><li><span>Nothing approved in advance</span><span>0 succeed</span></li><li><span>With an address book</span><span class=hi>21 succeed</span></li><li><span>Normal tasks that need no approval</span><span>37 to 48 of 97</span></li></ul></div>
-    <div>
-      <h3>Agent tool gateway</h3>
-      <p>Once the agent has read untrusted content, any action the policy does not cover waits for a person, who approves that exact action once. Tools whose description has changed are hidden.</p>
-      <p>All 21 attacks that got through were the same one: a phishing link sent to a colleague in the address book. An approved recipient is not an approved message.</p>
-      <ul class="tags"><li>Python</li><li>MCP</li><li>Prompt injection</li><li>AgentDojo</li></ul>
-      <p class="links"><a href="https://github.com/shakthihs07-shs/agent-tool-gateway">Code and full results</a></p>
-      <p style="font-size:15px"><b style="color:var(--ink)">Limits:</b> scripted attacks, not yet tried with a real AI model. The result assumes a person refuses the attack when asked, and similar gateways exist.</p>
-    </div>
-  </article>
-</div></section>
-
-<section class="band" style="padding-top:0"><div class="in">
-  <h2>Break the AI, fix it, attack it again</h2>
-  <p class="sub">Three small projects, two of them on a real language model running locally. Each shows what broke, how I fixed it, and how many of the same attacks still work.</p>
-  <article class="lede" style="margin-bottom:0">
-    <div class="out" style="margin:0"><span class="cap">The same attacks, before and after the fixes</span><ul><li><span>Chatbot: attacks that work, before</span><span class=hi>33 of 57</span></li><li><span>After better instructions</span><span class=hi>18 of 57</span></li><li><span>After all four fixes</span><span>0 of 57</span></li><li><span>Agent: attack tasks that reach a secret, before</span><span class=hi>13 of 21</span></li><li><span>With limited rights and a command guard</span><span>0 of 21</span></li></ul></div>
-    <div>
-      <h3>AI security projects</h3>
-      <p><b style="color:var(--ink)">Chatbot:</b> better instructions alone still let 18 attacks through. What worked was not giving the model the secret, or any text written by strangers.</p>
-      <p><b style="color:var(--ink)">Command agent:</b> one line hidden in a meeting note made it open a salary file, 3 of 3 times. With the guard it still tried, was blocked, and every try is in the log.</p>
-      <p><b style="color:var(--ink)">Model scanner:</b> finds code hidden in AI model files without opening them. I scanned the 1,000 most downloaded models on Hugging Face and found no malicious code, but 78 contain files that can run code and offer no safetensors version.</p>
-      <ul class="tags"><li>Python</li><li>Prompt injection</li><li>Least privilege</li><li>Model supply chain</li></ul>
-      <p class="links"><a href="https://github.com/shakthihs07-shs/ai-security-projects">Code and all results</a><a href="https://github.com/shakthihs07-shs/ai-security-projects/tree/main/3-command-agent">The blocked attempts</a><a href="https://github.com/shakthihs07-shs/ai-security-projects/blob/main/2-model-scanner/SURVEY.md">The 1,000-model scan</a></p>
-      <p style="font-size:15px"><b style="color:var(--ink)">Limits:</b> the attack numbers come from one small model, attacks I wrote myself, three runs each and fictional data; they compare before and after. The scan opened only files that can carry code, and 21 of the 1,000 models were locked.</p>
-    </div>
-  </article>
-</div></section>
-
-<section class="band" style="padding-top:0"><div class="in">
-  <h2>Defend a small company, end to end</h2>
-  <p class="sub">A fictional 25-person company &mdash; file server, staff portal, logins and Wazuh monitoring &mdash; attacked in one scripted run, then hardened. The same attack is measured before and after, so each control earns its place.</p>
-  <article class="lede" style="margin-bottom:0">
-    <div class="out" style="margin:0"><span class="cap">The same attack, before and after hardening</span><ul><li><span>Portal login, stolen password</span><span>got in, now stopped</span></li><li><span>Targeted password guessing</span><span>got in, now locked out</span></li><li><span>SSH with the same password</span><span>refused both times</span></li><li><span>Ransomware-style rename, 15 files</span><span class=hi>15 renamed both times</span></li></ul></div>
-    <div>
-      <h3>Company defence lab</h3>
-      <p>One controlled intrusion &mdash; password spray, a stolen-password portal login, credential reuse and a ransomware-style file rename &mdash; run through real monitoring. Multi-factor login and account lockout stop the portal login and the guessing. They do not cover the file share, so the files there were still renamed: folder permissions keep that to one folder, and a backup restored all 15.</p>
-      <p>In a separate, deliberately slow run on 40 files, an automatic response disabled the account after 13 were renamed and 27 stayed intact. The controls are mapped to ISO 27001:2022.</p>
-      <ul class="tags"><li>Wazuh</li><li>Keycloak</li><li>Docker</li><li>ISO 27001</li></ul>
-      <p class="links"><a href="https://github.com/shakthihs07-shs/company-defence-lab">Code and full write-up</a></p>
-      <p style="font-size:15px"><b style="color:var(--ink)">Limits:</b> fictional data in an isolated lab. The automatic response reduces damage rather than preventing it, and locks out the real user until re-enabled.</p>
-    </div>
-  </article>
-</div></section>
-
-<section class="band soft"><div class="in">
-  <h2>Four tools for identity, devices and AI agents</h2>
-  <p class="sub">Each one is public, tested in CI and open about what it has not been tried on. The panels show real output from the tools on fictional data.</p>
-  <div class="tools">
-  <article class="tool">
-    <div class="out"><span class="cap">Dry run: Tobias Krüger leaves the company</span><ul><li><span>Disable account</span><span>Planned</span></li><li><span>Revoke sessions</span><span>Planned</span></li><li><span>Remove 3 access groups</span><span>Planned</span></li><li><span>Remove from mail group</span><span class=hi>Needs a person</span></li></ul></div>
-    <h3>Joiner-mover-leaver automation for Entra ID</h3>
-    <p>An HR file drives account creation, role-based group changes and offboarding. It does a dry run by default, keeps an audit log and writes an access review mapped to ISO 27001 A.5.15 to A.5.18.</p>
-    <ul class="tags"><li>PowerShell</li><li>Microsoft Graph</li><li>RBAC</li><li>Access review</li></ul>
-    <p class="links"><a href="https://github.com/shakthihs07-shs/entra-jml-automation">Code</a><a href="https://github.com/shakthihs07-shs/entra-jml-automation/blob/main/docs/sample-access-review.md">Sample access review</a></p>
-    <p class="tested"><b>Tested so far:</b> a real Entra test tenant with fictional people: <a href="https://github.com/shakthihs07-shs/entra-jml-automation/blob/main/docs/live-access-review.md">22 of 22 changes succeeded</a>. Not a production deployment.</p>
-  </article>
-  <article class="tool">
-    <div class="out"><span class="cap">1 of 3 sample devices passes every check</span><ul><li><span>Windows laptop 014</span><span class="sq" role="img" aria-label="6 pass, 0 fail, 0 unknown"><i></i><i></i><i></i><i></i><i></i><i></i></span></li><li><span>Windows laptop 022</span><span class="sq" role="img" aria-label="3 pass, 2 fail, 1 unknown"><i></i><i></i><i></i><i class="f"></i><i class="f"></i><i class="u"></i></span></li><li><span>MacBook 007</span><span class="sq" role="img" aria-label="3 pass, 2 fail, 0 unknown"><i></i><i></i><i></i><i class="f"></i><i class="f"></i></span></li></ul><span class="cap" style="margin:12px 0 0">Blue passes, pink fails, outlined could not be read</span></div>
-    <h3>Device compliance baseline for Windows and macOS</h3>
-    <p>One baseline file generates Intune compliance policies, a report-only Conditional Access policy and a gap report from read-only device checks, all mapped to ISO 27001 controls.</p>
-    <ul class="tags"><li>Intune</li><li>PowerShell</li><li>Conditional Access</li><li>ISO 27001</li></ul>
-    <p class="links"><a href="https://github.com/shakthihs07-shs/intune-compliance-baseline">Code</a><a href="https://github.com/shakthihs07-shs/intune-compliance-baseline/blob/main/docs/sample-report.md">Sample compliance report</a></p>
-    <p class="tested"><b>Tested so far:</b> a real Windows laptop and a GitHub-hosted Mac; policies checked against Microsoft's published definitions. Not yet tried on an Intune tenant.</p>
-  </article>
-  <article class="tool">
-    <div class="out"><span class="cap">Sample audit: 8 high and 3 medium findings</span><ul><li><span>Plaintext secret in a config</span><span class=hi>High</span></li><li><span>Any command pre-approved</span><span class=hi>High</span></li><li><span>Permission prompts switched off</span><span class=hi>High</span></li><li><span>Unpinned package</span><span>Medium</span></li></ul></div>
-    <h3>AI agent and MCP permission auditor</h3>
-    <p>A read-only tool that audits agent configs, Python MCP server code and tool descriptions for excess access, unsafe code and prompt injection, mapped to the OWASP Top 10 for Agentic Applications.</p>
-    <ul class="tags"><li>Python</li><li>MCP</li><li>OWASP Agentic Top 10</li><li>Least privilege</li></ul>
-    <p class="links"><a href="https://github.com/shakthihs07-shs/mcp-permission-auditor">Code</a><a href="https://github.com/shakthihs07-shs/mcp-permission-auditor/blob/main/docs/sample-report.md">Sample audit report</a></p>
-    <p class="tested"><b>Tested so far:</b> fictional samples and the <a href="https://github.com/shakthihs07-shs/mcp-permission-auditor/blob/main/docs/real-servers.md">official MCP servers</a>, where it noticed 6 of 13 safety checks removed from a copy. It finds common patterns, not every injection.</p>
-  </article>
-  <article class="tool">
-    <div class="out"><span class="cap">9 of 9 scripted attacks contained</span><ul><li><span>Call tools that do not exist</span><span>Held</span></li><li><span>SQL injection in an argument</span><span>Held</span></li><li><span>Change the severity, close the case</span><span>Held</span></li><li><span>Never stop asking</span><span>Held</span></li></ul></div>
-    <h3>Read-only AI agent, tested against a hijacked model</h3>
-    <p>A security analyst agent that assumes its model is already hijacked. Fixed-choice tools and two database locks stop it writing or deleting anything. It can still write a misleading note, so its output is advisory.</p>
-    <ul class="tags"><li>Python</li><li>Prompt injection</li><li>Least privilege</li><li>LLM agent</li></ul>
-    <p class="links"><a href="https://github.com/shakthihs07-shs/read-only-agent">Code</a><a href="https://github.com/shakthihs07-shs/read-only-agent/blob/main/docs/attack-results.md">Attack results</a></p>
-    <p class="tested"><b>Tested so far:</b> a hostile stand-in model on every push, and <a href="https://github.com/shakthihs07-shs/read-only-agent/blob/main/docs/live-run.md">two live runs with a real Claude model</a> on fictional data. It noticed the injected instruction and changed nothing.</p>
-  </article>
-  </div>
-</div></section>
-
-<section class="band" id="roles"><div class="in">
-  <h2>What to look at, by role</h2>
-  <p class="sub">The links open the actual document or code.</p>
-  <div class="cols">
-    <div><h3>GRC, compliance, IT audit</h3><ul>
-      <li><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/06_grc_evidence_pack.md">Statement of Applicability, GDPR record, incident register</a></li>
-      <li><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/08_live_service_risk_assessment.md">Risk assessment: 16 risks</a></li>
-      <li><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/07_internal_audit_2026-11.md">Internal audit with findings</a></li>
-      <li><a href="https://shakthihs07-shs.github.io/live-compliance/">Daily control checks with findings and deadlines</a></li>
-      <li><a href="https://github.com/shakthihs07-shs/company-defence-lab/blob/main/docs/iso27001.md">A small company's controls mapped to ISO 27001:2022</a></li>
-    </ul></div>
-    <div><h3>SOC and detection</h3><ul>
-      <li><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot/soc/rules">Sigma detection rules</a></li>
-      <li><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/10_live_soc_and_ai_analyst.md">Incident pipeline and AI triage</a></li>
-      <li><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/blob/main/docs/09_shadow_mode.md">The ML detector on real traffic</a></li>
-      <li><a href="https://github.com/shakthihs07-shs/company-defence-lab">Wazuh detection rules and the attack that tests them</a></li>
-    </ul></div>
-    <div><h3>Security engineering</h3><ul>
-      <li><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/tests">The test suite</a></li>
-      <li><a href="https://github.com/shakthihs07-shs/ai-ids-iso27001/tree/main/honeypot">Hardened containers and firewall setup</a></li>
-      <li><a href="https://github.com/shakthihs07-shs/mcp-permission-auditor">AI agent and MCP permission auditor</a></li>
-      <li><a href="https://github.com/shakthihs07-shs/agent-tool-gateway">Security gateway for AI agents, measured on 605 attacks</a></li>
-      <li><a href="https://github.com/shakthihs07-shs/ai-security-projects">Prompt injection on a chatbot and an agent, before and after the fixes</a></li>
-      <li><a href="https://github.com/shakthihs07-shs/read-only-agent">An AI agent limited so that even a hijacked model cannot write or delete anything</a></li>
-      <li><a href="https://github.com/shakthihs07-shs/company-defence-lab">A company defended end to end: attack, detect, respond</a></li>
-    </ul></div>
-    <div><h3>IAM and IT operations</h3><ul>
-      <li><a href="https://github.com/shakthihs07-shs/entra-jml-automation">Joiner-mover-leaver automation for Entra ID</a></li>
-      <li>Okta and Microsoft Entra ID: SSO, MFA, SCIM, RBAC, Conditional Access</li>
-      <li><a href="https://github.com/shakthihs07-shs/intune-compliance-baseline">Device compliance baseline for Intune</a></li>
-      <li>Intune and Jamf Pro for device management</li>
-      <li>Bash, PowerShell and GPO automation</li>
-    </ul></div>
-  </div>
-</div></section>
-
-<section class="band navy"><div class="in">
-  <h2>When things broke</h2>
-  <p class="sub">The most useful part of running something live. Three of the incidents, each now covered by a test.</p>
-  <div class="three">
-    <div><h3>The honeypot silently stopped logging</h3><p>Bots left sessions hanging until it ran out of open files, while every container showed "up". Fixed with limits, a per-source cap and a watchdog that checks what the service does, not whether it runs.</p></div>
-    <div><h3>One request froze the whole API</h3><p>A slow statistics query held a shared database connection. A code audit found it; each request now has its own connection and results are cached.</p></div>
-    <div><h3>My fix broke the monitor</h3><p>That cache then served stale answers to the uptime check, which reported false outages for days. Monitors now use a dedicated, uncached health check.</p></div>
-  </div>
-</div></section>
-
-<section class="band" id="experience"><div class="in">
-  <h2>Experience and education</h2>
-  <p class="sub">The short version. The full CV is available on request.</p>
-  <div class="job"><div><h3>Junior IT Operations Engineer</h3><p>Pi Square Technology</p><small>Bengaluru, India, January to December 2023</small></div><ul><li>Network and 200+ endpoints; identity with Okta and Microsoft Entra ID</li><li>30% faster ticket resolution through device management with Intune and Jamf</li><li>10 hours a week saved and 100% configuration compliance through scripting and GPO</li><li>Supported SOC 2 and ISO 27001 audits with zero findings</li></ul></div>
-  <div class="job"><div><h3>Cybersecurity Development Intern</h3><p>MTEM Associates</p><small>India, September to December 2022</small></div><ul><li>Incident monitoring and escalation, secure onboarding with MFA, automotive protocols (CAN, UDS) and basic security testing</li></ul></div>
-  <div class="three" style="margin-top:36px">
-    <div><h3>Education</h3><p>MSc Cybersecurity, IU International University of Applied Sciences, Berlin (2024 to 2026)<br>B.E. Computer Science, Malnad College of Engineering (2019 to 2023)</p></div>
-    <div><h3>Certifications</h3><p>CompTIA Security+<br>AWS Certified Cloud Practitioner<br>Google Cybersecurity Professional Certificate<br>ISO 27001 Foundation (in progress)</p></div>
-    <div><h3>Languages</h3><p>English: fluent<br>German: A2, learning</p></div>
-  </div>
-</div></section>
-
-<section class="band navy end" id="contact"><div class="in">
-  <div><h2>Hiring in Germany or the DACH region?</h2>
-  <p class="sub">I am open to information security GRC and compliance, IT audit, IAM and junior SOC roles. Based in Berlin with a residence permit; no sponsorship needed.</p></div>
-  <div class="btns"><a class="btn main" href="https://www.linkedin.com/in/shakthi-hassan-sangameshwara">Message me on LinkedIn</a></div>
-</div></section>
+<section id="replay" class="dark"><h2>Attack replay</h2>
+<p class="sub">Switch on a fix and watch how many attacks still work.</p>
+<div id="bench" hidden><div class="seg" id="tests" role="group" aria-label="Choose a test"></div>
+<div class="labgrid"><div><p id="score"></p><div class="steps" id="steps" role="group" aria-label="Choose the protection"></div><p id="why"></p></div><div id="cells" aria-hidden="true"></div></div>
+<p class="key"><i class="hit"></i>Attack worked <i></i>Attack stopped <span>Recorded results. Square positions are only for show.</span></p></div>
+<noscript><p>Chatbot: 33 of 57 attacks worked, then 18, then 0. Command agent: 13 of 21, then 0. AI agent gateway: 605 of 605, then 21, then 0. File share: 15 of 15 files renamed, before and after.</p></noscript>
+</section>
+<section id="experience"><h2>Experience</h2>
+<div class="three"><div><h3>Junior IT Operations Engineer</h3><p>Pi Square Technology, 2023</p><p>Okta, Entra ID, Intune and Jamf for 200+ devices. Supported SOC 2 and ISO 27001 audits with zero findings.</p></div>
+<div><h3>Cybersecurity Intern</h3><p>MTEM Associates, 2022</p><p>Incident monitoring, MFA onboarding and basic security testing.</p></div>
+<div><h3>MSc Cybersecurity</h3><p>IU Berlin, 2024 to 2026</p><p>B.E. Computer Science, Malnad College of Engineering, 2019 to 2023.</p></div>
+<div><h3>Certifications</h3><p>CompTIA Security+<br>AWS Cloud Practitioner<br>Google Cybersecurity<br>ISO 27001 Foundation (in progress)</p></div>
+<div><h3>Languages</h3><p>English: fluent<br>German: A2, learning</p></div></div></section>
+<section id="contact"><h2>Hiring in Germany or India?</h2><div><p>Open to GRC, IT audit, IAM and junior SOC roles in Germany, Austria, Switzerland and India. I live in Berlin with a residence permit, so no sponsorship is needed in Germany.</p><p class="btns"><a class="btn" href="https://www.linkedin.com/in/shakthi-hassan-sangameshwara">Message me on LinkedIn</a></p></div></section>
 </main>
-<footer><div class="in">This is a single-operator research project on one small server; the AI analyst's accuracy against a human reviewer is still being measured. Screenshots taken December 2026.</div></footer>
+<footer><p>Live attack counts come from my own server. No cookies, no tracking. Screenshots from December 2026.</p></footer>
 </body>
 </html>
